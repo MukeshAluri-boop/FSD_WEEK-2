@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2a9d8f"/><stop offset="1" stop-color="#264653"/></linearGradient></defs>
+    <rect width="900" height="560" rx="34" fill="url(#g)"/>
+    <circle cx="720" cy="115" r="78" fill="#fff" opacity=".18"/><path d="M0 420 Q180 300 360 430 T900 400 V560 H0Z" fill="#101820" opacity=".25"/>
+    <path d="M300 365 Q300 220 450 220 Q600 220 600 365 L630 475 H270Z" fill="#17202a" opacity=".88"/>
+    <circle cx="450" cy="205" r="105" fill="#f2c6a0"/>
+    <path d="M340 175 L365 65 L420 125 L455 48 L500 125 L550 72 L565 190 Q500 130 450 145 Q390 130 340 175Z" fill="#20212b"/>
+    <circle cx="410" cy="210" r="12" fill="#20212b"/><circle cx="490" cy="210" r="12" fill="#20212b"/>
+    <path d="M420 265 Q450 285 480 265" stroke="#8d3c35" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <text x="52" y="78" fill="white" font-family="Arial,sans-serif" font-size="38" font-weight="bold">DEMON SLAYER</text>
+    <text x="52" y="515" fill="white" font-family="Arial,sans-serif" font-size="20">A swordsman-inspired hero with a patterned haori</text>
+    </svg>
